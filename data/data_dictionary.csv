@@ -1,0 +1,25 @@
+Column,Description
+customerID,Unique customer identifier
+gender,Customer gender
+SeniorCitizen,Whether the customer is a senior citizen
+Partner,Whether the customer has a partner
+Dependents,Whether the customer has dependents
+tenure,Number of months the customer has stayed with the company
+PhoneService,Whether the customer has phone service
+MultipleLines,Whether the customer has multiple phone lines
+InternetService,Type of internet service
+OnlineSecurity,Whether the customer has online security
+OnlineBackup,Whether the customer has online backup
+DeviceProtection,Whether the customer has device protection
+TechSupport,Whether the customer has tech support
+StreamingTV,Whether the customer has streaming TV
+StreamingMovies,Whether the customer has streaming movies
+Contract,Customer contract type
+PaperlessBilling,Whether the customer uses paperless billing
+PaymentMethod,Customer payment method
+MonthlyCharges,Monthly amount charged to the customer
+TotalCharges,Total amount charged to the customer
+Churn,Whether the customer churned
+ChurnFlag,"Binary churn variable: 1 = churned, 0 = retained"
+TenureGroup,Grouped tenure category
+CustomerSegment,Business customer segment
